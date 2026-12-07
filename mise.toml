@@ -1,7 +1,7 @@
 [tools]
 node = { version = "lts" }
 pnpm = "latest"
-prek = "0.6.0"
+prek = "0.6.1"
 
 [tasks]
 "run dev" = { run = "pnpm run dev" }
